@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Available JSON Files</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 40px; }
+    ul { list-style: none; padding: 0; }
+    li { margin: 8px 0; }
+    a { text-decoration: none; color: blue; }
+  </style>
+</head>
+<body>
+  <h2>Available Test Result Files</h2>
+  <ul id="fileList"></ul>
+
+  <script>
+    // Hardcode or fetch directory listing
+    const files = ["data1.json", "data2.json", "data3.json"];
+
+    const list = document.getElementById("fileList");
+    files.forEach(file => {
+      const li = document.createElement("li");
+      const link = document.createElement("a");
+      link.href = "viewer.html?file=" + file;
+      link.textContent = file;
+      li.appendChild(link);
+      list.appendChild(li);
+    });
+  </script>
+</body>
+</html>

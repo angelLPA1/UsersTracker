@@ -1,0 +1,1185 @@
+[
+  {
+    "timestamp": "2026-02-09T20:50:08.7491636Z",
+    "bag": "Default customers",
+    "user": "CHURCHILL1",
+    "action": "Taken",
+    "testCase": "WOValidationInteractiveDiagramECMYes"
+  },
+  {
+    "timestamp": "2026-02-09T20:50:10.6783751Z",
+    "bag": "Default customers",
+    "user": "GORBACHA1",
+    "action": "Taken",
+    "testCase": "WOValidationSupplierCallInECMYes"
+  },
+  {
+    "timestamp": "2026-02-09T20:50:10.6836102Z",
+    "bag": "Default customers",
+    "user": "JOBE",
+    "action": "Taken",
+    "testCase": "WOValidationTechVaulECMYes"
+  },
+  {
+    "timestamp": "2026-02-09T20:50:11.7080704Z",
+    "bag": "Default customers",
+    "user": "GREGER",
+    "action": "Taken",
+    "testCase": "WOValidationSearchResultsPageECMYes"
+  },
+  {
+    "timestamp": "2026-02-09T20:50:13.163191Z",
+    "bag": "Default customers",
+    "user": "KRASILNIKO1",
+    "action": "Taken",
+    "testCase": "WOValidationStockIssueECMYes"
+  },
+  {
+    "timestamp": "2026-02-09T20:50:13.233338Z",
+    "bag": "Default customers",
+    "user": "DICKENS",
+    "action": "Taken",
+    "testCase": "WOValidationWalkInECMYes"
+  },
+  {
+    "timestamp": "2026-02-09T20:50:13.2903125Z",
+    "bag": "Default customers",
+    "user": "BENJAMIN",
+    "action": "Taken",
+    "testCase": "WOValidationNewNonCatalogECMYes"
+  },
+  {
+    "timestamp": "2026-02-09T20:50:13.9976347Z",
+    "bag": "Default customers",
+    "user": "LINCOLN",
+    "action": "Taken",
+    "testCase": "WOValidationEquipmentECMYes"
+  },
+  {
+    "timestamp": "2026-02-09T20:50:48.6911744Z",
+    "bag": "Default customers",
+    "user": "BENJAMIN",
+    "action": "Returned",
+    "testCase": "WOValidationNewNonCatalogECMYes"
+  },
+  {
+    "timestamp": "2026-02-09T20:51:06.3791272Z",
+    "bag": "Default customers",
+    "user": "CHURCHILL1",
+    "action": "Returned",
+    "testCase": "WOValidationInteractiveDiagramECMYes"
+  },
+  {
+    "timestamp": "2026-02-09T20:51:15.8478406Z",
+    "bag": "Default customers",
+    "user": "DICKENS",
+    "action": "Returned",
+    "testCase": "WOValidationWalkInECMYes"
+  },
+  {
+    "timestamp": "2026-02-09T20:51:32.7543005Z",
+    "bag": "Default customers",
+    "user": "GREGER",
+    "action": "Returned",
+    "testCase": "WOValidationSearchResultsPageECMYes"
+  },
+  {
+    "timestamp": "2026-02-09T20:51:35.0387667Z",
+    "bag": "Default customers",
+    "user": "LINCOLN",
+    "action": "Returned",
+    "testCase": "WOValidationEquipmentECMYes"
+  },
+  {
+    "timestamp": "2026-02-09T20:51:41.9783071Z",
+    "bag": "Default customers",
+    "user": "GORBACHA1",
+    "action": "Returned",
+    "testCase": "WOValidationSupplierCallInECMYes"
+  },
+  {
+    "timestamp": "2026-02-09T20:51:58.3601599Z",
+    "bag": "Default customers",
+    "user": "JOBE",
+    "action": "Returned",
+    "testCase": "WOValidationTechVaulECMYes"
+  },
+  {
+    "timestamp": "2026-02-09T20:52:41.8627448Z",
+    "bag": "Default customers",
+    "user": "KRASILNIKO1",
+    "action": "Returned",
+    "testCase": "WOValidationStockIssueECMYes"
+  },
+  {
+    "timestamp": "2026-02-10T16:46:29.0610531Z",
+    "bag": "Default customers",
+    "user": "CHURCHILL1",
+    "action": "Taken",
+    "testCase": "SplitDeliveryMixedCart"
+  },
+  {
+    "timestamp": "2026-02-10T16:47:22.9802698Z",
+    "bag": "Default customers",
+    "user": "CHURCHILL1",
+    "action": "Returned",
+    "testCase": "SplitDeliveryMixedCart"
+  },
+  {
+    "timestamp": "2026-02-10T16:49:46.2567434Z",
+    "bag": "Default customers",
+    "user": "GORBACHA1",
+    "action": "Taken",
+    "testCase": "SplitDeliveryDifferentPickupSupplier"
+  },
+  {
+    "timestamp": "2026-02-10T16:49:46.347359Z",
+    "bag": "Default customers",
+    "user": "JOBE",
+    "action": "Taken",
+    "testCase": "ReviewingWoValidationShoppingCart"
+  },
+  {
+    "timestamp": "2026-02-10T16:49:47.7189044Z",
+    "bag": "Default customers",
+    "user": "CHURCHILL1",
+    "action": "Taken",
+    "testCase": "SplitDeliverySameSuppliers"
+  },
+  {
+    "timestamp": "2026-02-10T16:49:48.5687206Z",
+    "bag": "Default customers",
+    "user": "GREGER",
+    "action": "Taken",
+    "testCase": "SplitDeliveryMixedCart"
+  },
+  {
+    "timestamp": "2026-02-10T16:49:48.6897134Z",
+    "bag": "Default customers",
+    "user": "KRASILNIKO1",
+    "action": "Taken",
+    "testCase": "ReviewingWoValidationTechVault"
+  },
+  {
+    "timestamp": "2026-02-10T16:49:49.1920283Z",
+    "bag": "Default customers",
+    "user": "DICKENS",
+    "action": "Taken",
+    "testCase": "SearchPostFilterAttribute"
+  },
+  {
+    "timestamp": "2026-02-10T16:49:49.3674689Z",
+    "bag": "Default customers",
+    "user": "BENJAMIN",
+    "action": "Taken",
+    "testCase": "SearchPreFilterManufacturerPartNumber"
+  },
+  {
+    "timestamp": "2026-02-10T16:49:49.4104805Z",
+    "bag": "Default customers",
+    "user": "LINCOLN",
+    "action": "Taken",
+    "testCase": "SearchPreFilterSupplierPartNumber"
+  },
+  {
+    "timestamp": "2026-02-10T16:50:04.9017712Z",
+    "bag": "Default customers",
+    "user": "CASEOH",
+    "action": "Taken",
+    "testCase": "WOValidationPunchOut"
+  },
+  {
+    "timestamp": "2026-02-10T16:50:30.366816Z",
+    "bag": "Default customers",
+    "user": "KRASILNIKO1",
+    "action": "Returned",
+    "testCase": "ReviewingWoValidationTechVault"
+  },
+  {
+    "timestamp": "2026-02-10T16:50:43.158715Z",
+    "bag": "Default customers",
+    "user": "KRASILNIKO1",
+    "action": "Taken",
+    "testCase": "FullShoppingCartFunctionality"
+  },
+  {
+    "timestamp": "2026-02-10T16:50:58.6286521Z",
+    "bag": "Default customers",
+    "user": "DICKENS",
+    "action": "Returned",
+    "testCase": "SearchPostFilterAttribute"
+  },
+  {
+    "timestamp": "2026-02-10T16:50:58.6364442Z",
+    "bag": "Default customers",
+    "user": "DICKENS",
+    "action": "Taken",
+    "testCase": "RefrigerantAndRefrigerantPickUpOnlyPopUp"
+  },
+  {
+    "timestamp": "2026-02-10T16:51:05.0158765Z",
+    "bag": "Default customers",
+    "user": "LINCOLN",
+    "action": "Returned",
+    "testCase": "SearchPreFilterSupplierPartNumber"
+  },
+  {
+    "timestamp": "2026-02-10T16:51:05.0262416Z",
+    "bag": "Default customers",
+    "user": "LINCOLN",
+    "action": "Taken",
+    "testCase": "SubmitOrderForDistantStore"
+  },
+  {
+    "timestamp": "2026-02-10T16:51:09.6796401Z",
+    "bag": "Default customers",
+    "user": "BENJAMIN",
+    "action": "Returned",
+    "testCase": "SearchPreFilterManufacturerPartNumber"
+  },
+  {
+    "timestamp": "2026-02-10T16:51:14.4130096Z",
+    "bag": "Default customers",
+    "user": "BENJAMIN",
+    "action": "Taken",
+    "testCase": "ReceiveItems"
+  },
+  {
+    "timestamp": "2026-02-10T16:51:27.3606095Z",
+    "bag": "Default customers",
+    "user": "JOBE",
+    "action": "Returned",
+    "testCase": "ReviewingWoValidationShoppingCart"
+  },
+  {
+    "timestamp": "2026-02-10T16:51:29.3179508Z",
+    "bag": "Default customers",
+    "user": "JOBE",
+    "action": "Taken",
+    "testCase": "SupplierCallInShouldAllowPdfOrImageAttachment"
+  },
+  {
+    "timestamp": "2026-02-10T16:52:22.4170964Z",
+    "bag": "Default customers",
+    "user": "CASEOH",
+    "action": "Returned",
+    "testCase": "WOValidationPunchOut"
+  },
+  {
+    "timestamp": "2026-02-10T16:52:22.426075Z",
+    "bag": "Default customers",
+    "user": "CASEOH",
+    "action": "Taken",
+    "testCase": "FavoriteOrders_Customer_Sharing"
+  },
+  {
+    "timestamp": "2026-02-10T16:52:24.0546263Z",
+    "bag": "Customers For Sharing",
+    "user": "FYODOR",
+    "action": "Taken",
+    "testCase": "FavoriteOrders_Customer_Sharing"
+  },
+  {
+    "timestamp": "2026-02-10T16:52:26.9480066Z",
+    "bag": "Default customers",
+    "user": "GORBACHA1",
+    "action": "Returned",
+    "testCase": "SplitDeliveryDifferentPickupSupplier"
+  },
+  {
+    "timestamp": "2026-02-10T16:52:26.9519448Z",
+    "bag": "Default customers",
+    "user": "GORBACHA1",
+    "action": "Taken",
+    "testCase": "WOValidationEquipmentECMYes"
+  },
+  {
+    "timestamp": "2026-02-10T16:52:36.9454827Z",
+    "bag": "Default customers",
+    "user": "KRASILNIKO1",
+    "action": "Returned",
+    "testCase": "FullShoppingCartFunctionality"
+  },
+  {
+    "timestamp": "2026-02-10T16:52:36.9561689Z",
+    "bag": "Default customers",
+    "user": "KRASILNIKO1",
+    "action": "Taken",
+    "testCase": "WOValidationNewNonCatalogECMYes"
+  },
+  {
+    "timestamp": "2026-02-10T16:52:58.7739031Z",
+    "bag": "Default customers",
+    "user": "JOBE",
+    "action": "Returned",
+    "testCase": "SupplierCallInShouldAllowPdfOrImageAttachment"
+  },
+  {
+    "timestamp": "2026-02-10T16:53:17.6679584Z",
+    "bag": "Default customers",
+    "user": "KRASILNIKO1",
+    "action": "Returned",
+    "testCase": "WOValidationNewNonCatalogECMYes"
+  },
+  {
+    "timestamp": "2026-02-10T16:53:34.250424Z",
+    "bag": "Default customers",
+    "user": "GORBACHA1",
+    "action": "Returned",
+    "testCase": "WOValidationEquipmentECMYes"
+  },
+  {
+    "timestamp": "2026-02-10T16:54:30.1930601Z",
+    "bag": "Default customers",
+    "user": "BENJAMIN",
+    "action": "Returned",
+    "testCase": "ReceiveItems"
+  },
+  {
+    "timestamp": "2026-02-10T16:55:21.6328853Z",
+    "bag": "Default customers",
+    "user": "DICKENS",
+    "action": "Returned",
+    "testCase": "RefrigerantAndRefrigerantPickUpOnlyPopUp"
+  },
+  {
+    "timestamp": "2026-02-10T16:57:39.5766997Z",
+    "bag": "Default customers",
+    "user": "LINCOLN",
+    "action": "Returned",
+    "testCase": "SubmitOrderForDistantStore"
+  },
+  {
+    "timestamp": "2026-02-10T16:57:49.1792146Z",
+    "bag": "Default customers",
+    "user": "LINCOLN",
+    "action": "Taken",
+    "testCase": "ManageFormsEditDelete"
+  },
+  {
+    "timestamp": "2026-02-10T16:58:51.9451987Z",
+    "bag": "Default customers",
+    "user": "LINCOLN",
+    "action": "Returned",
+    "testCase": "ManageFormsEditDelete"
+  },
+  {
+    "timestamp": "2026-02-10T18:04:44.1196338Z",
+    "bag": "Default customers",
+    "user": "GORBACHA1",
+    "action": "Taken",
+    "testCase": "PickUpOrdersWithEnableLocationForInventoryItems"
+  },
+  {
+    "timestamp": "2026-02-10T18:04:44.2148756Z",
+    "bag": "Default customers",
+    "user": "JOBE",
+    "action": "Taken",
+    "testCase": "FavoriteOrders_Customer_Sharing"
+  },
+  {
+    "timestamp": "2026-02-10T18:04:44.3321686Z",
+    "bag": "Default customers",
+    "user": "GREGER",
+    "action": "Taken",
+    "testCase": "MobileInventoryApprovingProcess"
+  },
+  {
+    "timestamp": "2026-02-10T18:04:44.4033753Z",
+    "bag": "Default customers",
+    "user": "KRASILNIKO1",
+    "action": "Taken",
+    "testCase": "PickUpOrderSubmittingFromTheSearchFieldInTheHeader"
+  },
+  {
+    "timestamp": "2026-02-10T18:04:44.4529415Z",
+    "bag": "Default customers",
+    "user": "DICKENS",
+    "action": "Taken",
+    "testCase": "EditDeliveryOption_WalmartWorkOrderAndPuertoRicoShipTo"
+  },
+  {
+    "timestamp": "2026-02-10T18:04:44.945453Z",
+    "bag": "Default customers",
+    "user": "BENJAMIN",
+    "action": "Taken",
+    "testCase": "MobileInventoryPrivilegesAndMainFields"
+  },
+  {
+    "timestamp": "2026-02-10T18:04:44.9780221Z",
+    "bag": "Default customers",
+    "user": "LINCOLN",
+    "action": "Taken",
+    "testCase": "EditDeliveryOption_PuertoRicoStateWorkOrder"
+  },
+  {
+    "timestamp": "2026-02-10T18:04:46.9226208Z",
+    "bag": "Default customers",
+    "user": "CHURCHILL1",
+    "action": "Taken",
+    "testCase": "ReceiveItems"
+  },
+  {
+    "timestamp": "2026-02-10T18:04:49.0215592Z",
+    "bag": "Customers For Sharing",
+    "user": "FYODOR",
+    "action": "Taken",
+    "testCase": "FavoriteOrders_Customer_Sharing"
+  },
+  {
+    "timestamp": "2026-02-10T18:04:59.4794438Z",
+    "bag": "Default customers",
+    "user": "CASEOH",
+    "action": "Taken",
+    "testCase": "FullShoppingCartFunctionality"
+  },
+  {
+    "timestamp": "2026-02-10T18:05:15.5491947Z",
+    "bag": "Default customers",
+    "user": "DICKENS",
+    "action": "Returned",
+    "testCase": "EditDeliveryOption_WalmartWorkOrderAndPuertoRicoShipTo"
+  },
+  {
+    "timestamp": "2026-02-10T18:05:15.5537857Z",
+    "bag": "Default customers",
+    "user": "DICKENS",
+    "action": "Taken",
+    "testCase": "RefrigerantAndRefrigerantPickUpOnlyPopUp"
+  },
+  {
+    "timestamp": "2026-02-10T18:06:03.3816679Z",
+    "bag": "Default customers",
+    "user": "BENJAMIN",
+    "action": "Returned",
+    "testCase": "MobileInventoryPrivilegesAndMainFields"
+  },
+  {
+    "timestamp": "2026-02-10T18:06:03.3849623Z",
+    "bag": "Default customers",
+    "user": "BENJAMIN",
+    "action": "Taken",
+    "testCase": "POWorkbenchRedirectToServiceChannel"
+  },
+  {
+    "timestamp": "2026-02-10T18:06:22.1992698Z",
+    "bag": "Default customers",
+    "user": "CASEOH",
+    "action": "Returned",
+    "testCase": "FullShoppingCartFunctionality"
+  },
+  {
+    "timestamp": "2026-02-10T18:06:22.2147599Z",
+    "bag": "Default customers",
+    "user": "CASEOH",
+    "action": "Taken",
+    "testCase": "SearchPostFilterAttribute"
+  },
+  {
+    "timestamp": "2026-02-10T18:06:26.5384931Z",
+    "bag": "Default customers",
+    "user": "GREGER",
+    "action": "Returned",
+    "testCase": "MobileInventoryApprovingProcess"
+  },
+  {
+    "timestamp": "2026-02-10T18:06:26.5421498Z",
+    "bag": "Default customers",
+    "user": "GREGER",
+    "action": "Taken",
+    "testCase": "ManageFormsClone"
+  },
+  {
+    "timestamp": "2026-02-10T18:06:43.8811148Z",
+    "bag": "Default customers",
+    "user": "CHURCHILL1",
+    "action": "Returned",
+    "testCase": "ReceiveItems"
+  },
+  {
+    "timestamp": "2026-02-10T18:06:43.8890151Z",
+    "bag": "Default customers",
+    "user": "CHURCHILL1",
+    "action": "Taken",
+    "testCase": "ManageFormSearch"
+  },
+  {
+    "timestamp": "2026-02-10T18:06:44.7505546Z",
+    "bag": "Default customers",
+    "user": "LINCOLN",
+    "action": "Returned",
+    "testCase": "EditDeliveryOption_PuertoRicoStateWorkOrder"
+  },
+  {
+    "timestamp": "2026-02-10T18:06:44.7622103Z",
+    "bag": "Default customers",
+    "user": "LINCOLN",
+    "action": "Taken",
+    "testCase": "SplitDeliveryDifferentPickupSupplier"
+  },
+  {
+    "timestamp": "2026-02-10T18:07:23.8140534Z",
+    "bag": "Default customers",
+    "user": "GREGER",
+    "action": "Returned",
+    "testCase": "ManageFormsClone"
+  },
+  {
+    "timestamp": "2026-02-10T18:07:23.8293598Z",
+    "bag": "Default customers",
+    "user": "GREGER",
+    "action": "Taken",
+    "testCase": "SplitDeliveryMixedCart"
+  },
+  {
+    "timestamp": "2026-02-10T18:07:24.535712Z",
+    "bag": "Default customers",
+    "user": "BENJAMIN",
+    "action": "Returned",
+    "testCase": "POWorkbenchRedirectToServiceChannel"
+  },
+  {
+    "timestamp": "2026-02-10T18:07:24.5398479Z",
+    "bag": "Default customers",
+    "user": "BENJAMIN",
+    "action": "Taken",
+    "testCase": "SplitDeliverySameSuppliers"
+  },
+  {
+    "timestamp": "2026-02-10T18:07:40.4114947Z",
+    "bag": "Default customers",
+    "user": "CASEOH",
+    "action": "Returned",
+    "testCase": "SearchPostFilterAttribute"
+  },
+  {
+    "timestamp": "2026-02-10T18:07:46.5215053Z",
+    "bag": "Default customers",
+    "user": "CASEOH",
+    "action": "Taken",
+    "testCase": "ReviewingWoValidationShoppingCart"
+  },
+  {
+    "timestamp": "2026-02-10T18:08:03.4767861Z",
+    "bag": "Default customers",
+    "user": "CHURCHILL1",
+    "action": "Returned",
+    "testCase": "ManageFormSearch"
+  },
+  {
+    "timestamp": "2026-02-10T18:08:29.6101737Z",
+    "bag": "Default customers",
+    "user": "GREGER",
+    "action": "Returned",
+    "testCase": "SplitDeliveryMixedCart"
+  },
+  {
+    "timestamp": "2026-02-10T18:09:21.5027255Z",
+    "bag": "Default customers",
+    "user": "LINCOLN",
+    "action": "Returned",
+    "testCase": "SplitDeliveryDifferentPickupSupplier"
+  },
+  {
+    "timestamp": "2026-02-10T18:09:25.7943876Z",
+    "bag": "Default customers",
+    "user": "CASEOH",
+    "action": "Returned",
+    "testCase": "ReviewingWoValidationShoppingCart"
+  },
+  {
+    "timestamp": "2026-02-10T18:09:27.8624817Z",
+    "bag": "Default customers",
+    "user": "DICKENS",
+    "action": "Returned",
+    "testCase": "RefrigerantAndRefrigerantPickUpOnlyPopUp"
+  },
+  {
+    "timestamp": "2026-02-10T18:09:43.2872554Z",
+    "bag": "Default customers",
+    "user": "BENJAMIN",
+    "action": "Returned",
+    "testCase": "SplitDeliverySameSuppliers"
+  },
+  {
+    "timestamp": "2026-02-10T18:09:48.9388715Z",
+    "bag": "Default customers",
+    "user": "KRASILNIKO1",
+    "action": "Returned",
+    "testCase": "PickUpOrderSubmittingFromTheSearchFieldInTheHeader"
+  },
+  {
+    "timestamp": "2026-02-10T18:09:57.9667685Z",
+    "bag": "Default customers",
+    "user": "KRASILNIKO1",
+    "action": "Taken",
+    "testCase": "ManageFormsEditDelete"
+  },
+  {
+    "timestamp": "2026-02-10T18:10:26.0474019Z",
+    "bag": "Default customers",
+    "user": "KRASILNIKO1",
+    "action": "Returned",
+    "testCase": "ManageFormsEditDelete"
+  },
+  {
+    "timestamp": "2026-02-10T18:18:28.5439339Z",
+    "bag": "Default customers",
+    "user": "GORBACHA1",
+    "action": "Taken",
+    "testCase": "MobileInventoryPrivilegesAndMainFields"
+  },
+  {
+    "timestamp": "2026-02-10T18:18:31.6063007Z",
+    "bag": "Default customers",
+    "user": "JOBE",
+    "action": "Taken",
+    "testCase": "PickUpOrderSubmittingFromTheSearchFieldInTheHeader"
+  },
+  {
+    "timestamp": "2026-02-10T18:18:34.20036Z",
+    "bag": "Default customers",
+    "user": "GREGER",
+    "action": "Taken",
+    "testCase": "FavoriteOrders_Customer_Sharing"
+  },
+  {
+    "timestamp": "2026-02-10T18:18:34.2147914Z",
+    "bag": "Default customers",
+    "user": "KRASILNIKO1",
+    "action": "Taken",
+    "testCase": "ManageFormSearch"
+  },
+  {
+    "timestamp": "2026-02-10T18:18:34.2366522Z",
+    "bag": "Default customers",
+    "user": "DICKENS",
+    "action": "Taken",
+    "testCase": "ManageFormsClone"
+  },
+  {
+    "timestamp": "2026-02-10T18:18:35.0203371Z",
+    "bag": "Default customers",
+    "user": "BENJAMIN",
+    "action": "Taken",
+    "testCase": "SearchPostFilterAttribute"
+  },
+  {
+    "timestamp": "2026-02-10T18:18:35.0916628Z",
+    "bag": "Default customers",
+    "user": "LINCOLN",
+    "action": "Taken",
+    "testCase": "MobileInventoryApprovingProcess"
+  },
+  {
+    "timestamp": "2026-02-10T18:18:35.1860507Z",
+    "bag": "Default customers",
+    "user": "CHURCHILL1",
+    "action": "Taken",
+    "testCase": "POWorkbenchRedirectToServiceChannel"
+  },
+  {
+    "timestamp": "2026-02-10T18:18:35.4380094Z",
+    "bag": "Default customers",
+    "user": "CASEOH",
+    "action": "Taken",
+    "testCase": "PickUpOrdersWithEnableLocationForInventoryItems"
+  },
+  {
+    "timestamp": "2026-02-10T18:18:36.7580958Z",
+    "bag": "Customers For Sharing",
+    "user": "FYODOR",
+    "action": "Taken",
+    "testCase": "FavoriteOrders_Customer_Sharing"
+  },
+  {
+    "timestamp": "2026-02-10T18:19:31.131016Z",
+    "bag": "Default customers",
+    "user": "DICKENS",
+    "action": "Returned",
+    "testCase": "ManageFormsClone"
+  },
+  {
+    "timestamp": "2026-02-10T18:19:32.3572756Z",
+    "bag": "Default customers",
+    "user": "GORBACHA1",
+    "action": "Returned",
+    "testCase": "MobileInventoryPrivilegesAndMainFields"
+  },
+  {
+    "timestamp": "2026-02-10T18:19:36.0811303Z",
+    "bag": "Default customers",
+    "user": "KRASILNIKO1",
+    "action": "Returned",
+    "testCase": "ManageFormSearch"
+  },
+  {
+    "timestamp": "2026-02-10T18:19:50.4611682Z",
+    "bag": "Default customers",
+    "user": "BENJAMIN",
+    "action": "Returned",
+    "testCase": "SearchPostFilterAttribute"
+  },
+  {
+    "timestamp": "2026-02-10T18:19:50.7239909Z",
+    "bag": "Default customers",
+    "user": "CHURCHILL1",
+    "action": "Returned",
+    "testCase": "POWorkbenchRedirectToServiceChannel"
+  },
+  {
+    "timestamp": "2026-02-10T18:19:50.7451901Z",
+    "bag": "Default customers",
+    "user": "DICKENS",
+    "action": "Taken",
+    "testCase": "FullShoppingCartFunctionality"
+  },
+  {
+    "timestamp": "2026-02-10T18:19:53.6986256Z",
+    "bag": "Default customers",
+    "user": "KRASILNIKO1",
+    "action": "Taken",
+    "testCase": "EditDeliveryOption_PuertoRicoStateWorkOrder"
+  },
+  {
+    "timestamp": "2026-02-10T18:19:54.2536345Z",
+    "bag": "Default customers",
+    "user": "GORBACHA1",
+    "action": "Taken",
+    "testCase": "RefrigerantAndRefrigerantPickUpOnlyPopUp"
+  },
+  {
+    "timestamp": "2026-02-10T18:20:10.8352569Z",
+    "bag": "Default customers",
+    "user": "BENJAMIN",
+    "action": "Taken",
+    "testCase": "EditDeliveryOption_WalmartWorkOrderAndPuertoRicoShipTo"
+  },
+  {
+    "timestamp": "2026-02-10T18:20:11.799597Z",
+    "bag": "Default customers",
+    "user": "CHURCHILL1",
+    "action": "Taken",
+    "testCase": "ReceiveItems"
+  },
+  {
+    "timestamp": "2026-02-10T18:20:13.1903816Z",
+    "bag": "Default customers",
+    "user": "LINCOLN",
+    "action": "Returned",
+    "testCase": "MobileInventoryApprovingProcess"
+  },
+  {
+    "timestamp": "2026-02-10T18:20:26.6980109Z",
+    "bag": "Default customers",
+    "user": "LINCOLN",
+    "action": "Taken",
+    "testCase": "SplitDeliveryDifferentPickupSupplier"
+  },
+  {
+    "timestamp": "2026-02-10T18:20:40.1896248Z",
+    "bag": "Default customers",
+    "user": "BENJAMIN",
+    "action": "Returned",
+    "testCase": "EditDeliveryOption_WalmartWorkOrderAndPuertoRicoShipTo"
+  },
+  {
+    "timestamp": "2026-02-10T18:20:53.6450794Z",
+    "bag": "Default customers",
+    "user": "GREGER",
+    "action": "Returned",
+    "testCase": "FavoriteOrders_Customer_Sharing"
+  },
+  {
+    "timestamp": "2026-02-10T18:20:53.6765177Z",
+    "bag": "Customers For Sharing",
+    "user": "FYODOR",
+    "action": "Returned",
+    "testCase": "FavoriteOrders_Customer_Sharing"
+  },
+  {
+    "timestamp": "2026-02-10T18:20:54.7486888Z",
+    "bag": "Default customers",
+    "user": "BENJAMIN",
+    "action": "Taken",
+    "testCase": "SplitDeliveryMixedCart"
+  },
+  {
+    "timestamp": "2026-02-10T18:21:19.3887868Z",
+    "bag": "Default customers",
+    "user": "GREGER",
+    "action": "Taken",
+    "testCase": "SplitDeliverySameSuppliers"
+  },
+  {
+    "timestamp": "2026-02-10T18:21:26.6814731Z",
+    "bag": "Default customers",
+    "user": "DICKENS",
+    "action": "Returned",
+    "testCase": "FullShoppingCartFunctionality"
+  },
+  {
+    "timestamp": "2026-02-10T18:21:40.1979857Z",
+    "bag": "Default customers",
+    "user": "DICKENS",
+    "action": "Taken",
+    "testCase": "ReviewingWoValidationShoppingCart"
+  },
+  {
+    "timestamp": "2026-02-10T18:21:54.5824772Z",
+    "bag": "Default customers",
+    "user": "KRASILNIKO1",
+    "action": "Returned",
+    "testCase": "EditDeliveryOption_PuertoRicoStateWorkOrder"
+  },
+  {
+    "timestamp": "2026-02-10T18:22:02.9433105Z",
+    "bag": "Default customers",
+    "user": "BENJAMIN",
+    "action": "Returned",
+    "testCase": "SplitDeliveryMixedCart"
+  },
+  {
+    "timestamp": "2026-02-10T18:22:08.9071953Z",
+    "bag": "Default customers",
+    "user": "CHURCHILL1",
+    "action": "Returned",
+    "testCase": "ReceiveItems"
+  },
+  {
+    "timestamp": "2026-02-10T18:22:23.4778616Z",
+    "bag": "Default customers",
+    "user": "CASEOH",
+    "action": "Returned",
+    "testCase": "PickUpOrdersWithEnableLocationForInventoryItems"
+  },
+  {
+    "timestamp": "2026-02-10T18:23:10.603487Z",
+    "bag": "Default customers",
+    "user": "LINCOLN",
+    "action": "Returned",
+    "testCase": "SplitDeliveryDifferentPickupSupplier"
+  },
+  {
+    "timestamp": "2026-02-10T18:23:30.0062562Z",
+    "bag": "Default customers",
+    "user": "DICKENS",
+    "action": "Returned",
+    "testCase": "ReviewingWoValidationShoppingCart"
+  },
+  {
+    "timestamp": "2026-02-10T18:23:40.0160048Z",
+    "bag": "Default customers",
+    "user": "GREGER",
+    "action": "Returned",
+    "testCase": "SplitDeliverySameSuppliers"
+  },
+  {
+    "timestamp": "2026-02-10T18:24:28.9934451Z",
+    "bag": "Default customers",
+    "user": "GORBACHA1",
+    "action": "Returned",
+    "testCase": "RefrigerantAndRefrigerantPickUpOnlyPopUp"
+  },
+  {
+    "timestamp": "2026-02-10T18:32:37.865267Z",
+    "bag": "Default customers",
+    "user": "CASEOH",
+    "action": "Taken",
+    "testCase": "ManageFormsEditDelete"
+  },
+  {
+    "timestamp": "2026-02-10T18:33:07.0329682Z",
+    "bag": "Default customers",
+    "user": "CASEOH",
+    "action": "Returned",
+    "testCase": "ManageFormsEditDelete"
+  },
+  {
+    "timestamp": "2026-02-10T20:12:24.5043359Z",
+    "bag": "Default customers",
+    "user": "CHURCHILL1",
+    "action": "Taken",
+    "testCase": "EditDeliveryOption_PuertoRicoStateWorkOrder"
+  },
+  {
+    "timestamp": "2026-02-10T20:12:26.4852305Z",
+    "bag": "Default customers",
+    "user": "GORBACHA1",
+    "action": "Taken",
+    "testCase": "PickUpLocationRefreshInShoppingCart"
+  },
+  {
+    "timestamp": "2026-02-10T20:12:26.701258Z",
+    "bag": "Default customers",
+    "user": "JOBE",
+    "action": "Taken",
+    "testCase": "RefrigerantAndRefrigerantPickUpOnlyPopUp"
+  },
+  {
+    "timestamp": "2026-02-10T20:12:26.8318619Z",
+    "bag": "Default customers",
+    "user": "GREGER",
+    "action": "Taken",
+    "testCase": "FullShoppingCartFunctionality"
+  },
+  {
+    "timestamp": "2026-02-10T20:12:26.9582623Z",
+    "bag": "Default customers",
+    "user": "KRASILNIKO1",
+    "action": "Taken",
+    "testCase": "GoLocalLocationCatalogOrder"
+  },
+  {
+    "timestamp": "2026-02-10T20:12:27.0115856Z",
+    "bag": "Default customers",
+    "user": "DICKENS",
+    "action": "Taken",
+    "testCase": "PickUpOrdersWithDisableLocation"
+  },
+  {
+    "timestamp": "2026-02-10T20:12:27.8122623Z",
+    "bag": "Default customers",
+    "user": "BENJAMIN",
+    "action": "Taken",
+    "testCase": "EditDeliveryOption_WalmartWorkOrderAndPuertoRicoShipTo"
+  },
+  {
+    "timestamp": "2026-02-10T20:12:29.2526421Z",
+    "bag": "Default customers",
+    "user": "LINCOLN",
+    "action": "Taken",
+    "testCase": "ReceiveItems"
+  },
+  {
+    "timestamp": "2026-02-10T20:12:41.8948283Z",
+    "bag": "Default customers",
+    "user": "CASEOH",
+    "action": "Taken",
+    "testCase": "PickUpOrderSubmissionCheckOnOrderStatusPanel"
+  },
+  {
+    "timestamp": "2026-02-10T20:14:21.1101662Z",
+    "bag": "Default customers",
+    "user": "LINCOLN",
+    "action": "Returned",
+    "testCase": "ReceiveItems"
+  },
+  {
+    "timestamp": "2026-02-10T20:14:21.1179645Z",
+    "bag": "Default customers",
+    "user": "LINCOLN",
+    "action": "Taken",
+    "testCase": "PickUpOrderSubmittingFromTheSearchFieldInTheHeader"
+  },
+  {
+    "timestamp": "2026-02-10T20:15:37.1842875Z",
+    "bag": "Default customers",
+    "user": "KRASILNIKO1",
+    "action": "Returned",
+    "testCase": "GoLocalLocationCatalogOrder"
+  },
+  {
+    "timestamp": "2026-02-10T20:15:37.1897724Z",
+    "bag": "Default customers",
+    "user": "KRASILNIKO1",
+    "action": "Taken",
+    "testCase": "MobileInventoryApprovingProcess"
+  },
+  {
+    "timestamp": "2026-02-10T20:15:40.5294495Z",
+    "bag": "Default customers",
+    "user": "GREGER",
+    "action": "Returned",
+    "testCase": "FullShoppingCartFunctionality"
+  },
+  {
+    "timestamp": "2026-02-10T20:15:54.7506743Z",
+    "bag": "Default customers",
+    "user": "GREGER",
+    "action": "Taken",
+    "testCase": "MobileInventoryPrivilegesAndMainFields"
+  },
+  {
+    "timestamp": "2026-02-10T20:16:15.9537304Z",
+    "bag": "Default customers",
+    "user": "CASEOH",
+    "action": "Returned",
+    "testCase": "PickUpOrderSubmissionCheckOnOrderStatusPanel"
+  },
+  {
+    "timestamp": "2026-02-10T20:16:15.9582053Z",
+    "bag": "Default customers",
+    "user": "CASEOH",
+    "action": "Taken",
+    "testCase": "SearchPostFilterAttribute"
+  },
+  {
+    "timestamp": "2026-02-10T20:16:33.9279551Z",
+    "bag": "Default customers",
+    "user": "DICKENS",
+    "action": "Returned",
+    "testCase": "PickUpOrdersWithDisableLocation"
+  },
+  {
+    "timestamp": "2026-02-10T20:16:35.9777753Z",
+    "bag": "Default customers",
+    "user": "DICKENS",
+    "action": "Taken",
+    "testCase": "ManageFormSearch"
+  },
+  {
+    "timestamp": "2026-02-10T20:16:38.7365778Z",
+    "bag": "Default customers",
+    "user": "GORBACHA1",
+    "action": "Returned",
+    "testCase": "PickUpLocationRefreshInShoppingCart"
+  },
+  {
+    "timestamp": "2026-02-10T20:18:54.588904Z",
+    "bag": "Default customers",
+    "user": "CHURCHILL1",
+    "action": "Taken",
+    "testCase": "SplitDeliveryMixedCart"
+  },
+  {
+    "timestamp": "2026-02-10T20:21:35.8360673Z",
+    "bag": "Default customers",
+    "user": "CHURCHILL1",
+    "action": "Taken",
+    "testCase": "SplitDeliveryMixedCart"
+  },
+  {
+    "timestamp": "2026-02-10T20:22:25.2000407Z",
+    "bag": "Default customers",
+    "user": "CHURCHILL1",
+    "action": "Returned",
+    "testCase": "SplitDeliveryMixedCart"
+  },
+  {
+    "timestamp": "2026-02-10T20:24:21.2651584Z",
+    "bag": "Default customers",
+    "user": "CHURCHILL1",
+    "action": "Taken",
+    "testCase": "SplitDeliveryMixedCart"
+  },
+  {
+    "timestamp": "2026-02-10T20:27:03.6740938Z",
+    "bag": "Default customers",
+    "user": "CHURCHILL1",
+    "action": "Returned",
+    "testCase": "SplitDeliveryMixedCart"
+  },
+  {
+    "timestamp": "2026-02-10T20:27:27.7640168Z",
+    "bag": "Default customers",
+    "user": "CHURCHILL1",
+    "action": "Taken",
+    "testCase": "SplitDeliveryMixedCart"
+  },
+  {
+    "timestamp": "2026-02-10T20:28:31.4297232Z",
+    "bag": "Default customers",
+    "user": "CHURCHILL1",
+    "action": "Returned",
+    "testCase": "SplitDeliveryMixedCart"
+  },
+  {
+    "timestamp": "2026-02-10T20:28:57.9103504Z",
+    "bag": "Default customers",
+    "user": "CHURCHILL1",
+    "action": "Taken",
+    "testCase": "SubmitOrderForDistantStore"
+  },
+  {
+    "timestamp": "2026-02-10T20:31:14.8594693Z",
+    "bag": "Default customers",
+    "user": "CHURCHILL1",
+    "action": "Returned",
+    "testCase": "SubmitOrderForDistantStore"
+  },
+  {
+    "timestamp": "2026-02-10T20:32:12.6227401Z",
+    "bag": "Default customers",
+    "user": "CHURCHILL1",
+    "action": "Taken",
+    "testCase": "SubmitOrderForDistantStore"
+  },
+  {
+    "timestamp": "2026-02-10T20:36:14.7849444Z",
+    "bag": "Default customers",
+    "user": "CHURCHILL1",
+    "action": "Returned",
+    "testCase": "SubmitOrderForDistantStore"
+  },
+  {
+    "timestamp": "2026-02-10T21:09:27.4744523Z",
+    "bag": "Mobile Employee for android",
+    "user": "ASCARI",
+    "action": "Taken",
+    "testCase": "BuyItAgainOrderStatusAddToCart"
+  },
+  {
+    "timestamp": "2026-02-10T21:11:28.2436009Z",
+    "bag": "Mobile Employee for android",
+    "user": "ASCARI",
+    "action": "Returned",
+    "testCase": "BuyItAgainOrderStatusAddToCart"
+  },
+  {
+    "timestamp": "2026-02-10T21:14:21.7709397Z",
+    "bag": "Mobile Employee for android",
+    "user": "ASCARI",
+    "action": "Taken",
+    "testCase": "BuyItAgainOrderStatusAddToCart"
+  },
+  {
+    "timestamp": "2026-02-10T21:16:52.6503929Z",
+    "bag": "Mobile Employee for android",
+    "user": "ASCARI",
+    "action": "Returned",
+    "testCase": "BuyItAgainOrderStatusAddToCart"
+  },
+  {
+    "timestamp": "2026-02-10T21:20:16.0301349Z",
+    "bag": "Mobile Employee for android",
+    "user": "ASCARI",
+    "action": "Taken",
+    "testCase": "ApprovalChainCorpAdmin_395"
+  },
+  {
+    "timestamp": "2026-02-10T21:22:50.4653975Z",
+    "bag": "Mobile Employee for android",
+    "user": "ASCARI",
+    "action": "Returned",
+    "testCase": "ApprovalChainCorpAdmin_395"
+  },
+  {
+    "timestamp": "2026-02-10T21:29:16.5031262Z",
+    "bag": "Mobile Employee for android",
+    "user": "ASCARI",
+    "action": "Taken",
+    "testCase": "ApprovalChainCorpAdmin_395"
+  },
+  {
+    "timestamp": "2026-02-10T21:31:12.4762602Z",
+    "bag": "Mobile Employee for android",
+    "user": "ASCARI",
+    "action": "Returned",
+    "testCase": "ApprovalChainCorpAdmin_395"
+  },
+  {
+    "timestamp": "2026-02-10T21:35:29.1419272Z",
+    "bag": "Mobile Employee for android",
+    "user": "ASCARI",
+    "action": "Taken",
+    "testCase": "ApprovalChainCorpAdmin_395"
+  },
+  {
+    "timestamp": "2026-02-10T21:37:24.8892743Z",
+    "bag": "Mobile Employee for android",
+    "user": "ASCARI",
+    "action": "Returned",
+    "testCase": "ApprovalChainCorpAdmin_395"
+  }
+]

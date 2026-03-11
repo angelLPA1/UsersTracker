@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Test Case Viewer</title>
+  <style>
+    table { border-collapse: collapse; width: 95%; margin: 20px auto; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+    th { background: #f4f4f4; cursor: pointer; }
+    .returned { color: green; }
+    .not-returned { color: red; }
+    #filters { text-align: center; margin: 20px; }
+    button { margin: 0 5px; padding: 6px 12px; }
+  </style>
+</head>
+<body>
+  <h2 style="text-align:center;">Test Case Results</h2>
+
+  <div id="filters">
+    <button onclick="filterTable('all')">Show All</button>
+    <button onclick="filterTable('returned')">Show Returned</button>
+    <button onclick="filterTable('not-returned')">Show Not Returned</button>
+  </div>
+
+  <table id="results">
+    <tr>
+      <th>Test Case</th>
+      <th>User</th>
+      <th>Status</th>
+      <th>Bag</th>
+      <th onclick="sortTable(4)">Taken Time ▲▼</th>
+      <th onclick="sortTable(5)">Return Time ▲▼</th>
+    </tr>
+  </table>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const file = params.get("file");
+
+    if (!file) {
+      document.body.innerHTML = "<p>No file selected. Go back to the index page.</p>";
+    } else {
+      fetch(file)
+        .then(response => response.json())
+        .then(data => {
+          const results = {};
+          data.forEach(entry => {
+            if (!results[entry.testCase]) {
+              results[entry.testCase] = { 
+                bag: entry.bag, 
+                user: entry.user || "-", 
+                taken: false, 
+                returned: false, 
+                takenTime: null,
+                returnTime: null 
+              };
+            }
+            if (entry.action === "Taken") {
+              results[entry.testCase].taken = true;
+              results[entry.testCase].takenTime = entry.timestamp;
+            }
+            if (entry.action === "Returned") {
+              results[entry.testCase].returned = true;
+              results[entry.testCase].returnTime = entry.timestamp;
+            }
+          });
+
+          const table = document.getElementById("results");
+          Object.keys(results).forEach(tc => {
+            const row = table.insertRow();
+            row.setAttribute("data-status", results[tc].returned ? "returned" : "not-returned");
+
+            row.insertCell(0).textContent = tc;
+            row.insertCell(1).textContent = results[tc].user;
+
+            const statusCell = row.insertCell(2);
+            if (results[tc].returned) {
+              statusCell.textContent = "Returned";
+              statusCell.className = "returned";
+            } else {
+              statusCell.textContent = "Not Returned";
+              statusCell.className = "not-returned";
+            }
+
+            row.insertCell(3).textContent = results[tc].bag;
+            row.insertCell(4).textContent = formatTime(results[tc].takenTime) || "-";
+            row.insertCell(5).textContent = formatTime(results[tc].returnTime) || "-";
+          });
+        });
+    }
+
+    function filterTable(filter) {
+      const rows = document.querySelectorAll("#results tr");
+      rows.forEach((row, index) => {
+        if (index === 0) return; // skip header
+        const status = row.getAttribute("data-status");
+        if (filter === "all") {
+          row.style.display = "";
+        } else if (filter === status) {
+          row.style.display = "";
+        } else {
+          row.style.display = "none";
+        }
+      });
+    }
+
+    function sortTable(colIndex) {
+      const table = document.getElementById("results");
+      let rows = Array.from(table.rows).slice(1); // skip header
+      rows.sort((a, b) => {
+        const aText = a.cells[colIndex].textContent;
+        const bText = b.cells[colIndex].textContent;
+        const aTime = aText === "-" ? 0 : new Date(aText).getTime();
+        const bTime = bText === "-" ? 0 : new Date(bText).getTime();
+        return aTime - bTime;
+      });
+      rows.forEach(row => table.appendChild(row));
+    }
+
+    function formatTime(timestamp) {
+      if (!timestamp) return null;
+      const date = new Date(timestamp);
+      // Trim seconds: show YYYY-MM-DD HH:MM
+      return date.getFullYear() + "-" +
+             String(date.getMonth()+1).padStart(2,"0") + "-" +
+             String(date.getDate()).padStart(2,"0") + " " +
+             String(date.getHours()).padStart(2,"0") + ":" +
+             String(date.getMinutes()).padStart(2,"0");
+    }
+  </script>
+</body>
+</html>
